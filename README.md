@@ -60,9 +60,9 @@ A disponibilidade e o comportamento de determinados recursos, especialmente câm
 6. Exportar os resultados para análise, validação e documentação.
 7. Realizar diligências complementares, quando necessário.
 
-## Compatibilidade com o APE
+## Compatibilidade com o sistema de patrimônio original
 
-Considerando a ausência de uma interface de integração disponibilizada pelo APE para o fluxo em questão, o SilvIA adota a importação e a exportação de arquivos através de planilhas como mecanismo de intercâmbio de informações.
+Considerando a ausência de uma interface de integração disponibilizada pelo sistema de gestão atual para o fluxo em questão, o SilvIA adota a importação e a exportação de arquivos através de planilhas como mecanismo de intercâmbio de informações.
 
 A aplicação foi concebida para trabalhar com estruturas de planilhas utilizadas e com arquivos provenientes do sistema patrimonial de origem.
 
