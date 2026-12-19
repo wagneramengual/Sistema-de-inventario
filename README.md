@@ -95,7 +95,7 @@ O SilvIA atua como ferramenta complementar de apoio ao inventário.
 
 ```mermaid
 flowchart LR
-    A[APE / Planilhas] -->|Importação| B[SilvIA - PWA]
+    A[Planilhas] -->|Importação| B[SilvIA - PWA]
     C[Inventariante] <-->|Conferência| B
     B <-->|Persistência local| D[Navegador]
     B -->|Exportação| E[Relatórios e arquivos]
